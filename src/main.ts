@@ -72,4 +72,4 @@ const load = async (url: string): Promise<void> => {
   update();
 };
 
-void load('/workouts.json');
+void load('/workouts-trasig.json');
